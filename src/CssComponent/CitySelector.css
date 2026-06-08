@@ -1,0 +1,19 @@
+.selected-city{
+    background-color: #CAAA98;
+    border-radius: 20px;
+    color: #202940;
+}
+.selected-city:hover{
+    cursor: pointer;
+    background-color: red;
+}
+.city-selector>select{
+    background-color: #CAAA98;
+    color: #202940  ;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+}
+.city-selector>select:hover{
+    cursor: pointer;
+}
